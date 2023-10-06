@@ -4,6 +4,8 @@ import random
 import requests
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 URL = "https://www.eduardolosilla.es/quiniela/ayudas/proximas"
 
 page = requests.get(URL, timeout=10)
